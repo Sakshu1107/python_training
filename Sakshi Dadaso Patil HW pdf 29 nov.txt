@@ -1,0 +1,73 @@
+#1. create a student dictionary to store a student's details: Name: Rahul Age: 20 Branch: Computer Engineering
+		
+Student_dict = {
+    "Name" : "Rahul",
+    "Age" : "20",
+    "Branch" : "Computer Engineering"
+}
+# Display the Complete Dictionary
+print(Student_dict)
+
+#write a program to display the students age using the key age
+Age =Student_dict.get("Age")
+print("Rahul's age is:=",Age)
+
+Age = Student_dict["Age"]
+print("Age is  =", Age)
+
+#2. Create a dictionary named products with the following data:'Laptop': 50000,'Mouse': 500,'Keyboard': 1000
+Productprice_dict = {
+    "Laptop" : "50000",
+    "Mouse" : "500",
+    "Keyboard" : "1000"
+    }
+#i display the price of Mouse.
+
+Mouse = Productprice_dict["Mouse"]
+print("Mouse Price is =", Mouse)
+
+#ii update price of keyboard to 1200
+		
+Productprice_dict["Keyboard"] = 1200
+print(Productprice_dict)
+
+3.Write a function calculate_grade() that accepts marks and returns:
+
+	A for marks >= 90
+	B for marks >= 75
+	C for marks >= 50
+	F for marks < 50
+	
+
+def Calculate_grade(marks):
+    if marks >=90: 
+        return "A"
+    elif marks >=75:
+        return "B"
+    elif marks >=50:
+         return "C"
+
+    else :
+         return "F"
+
+
+grade = Calculate_grade(marks)
+
+print("Your Grade is:", grade)
+
+
+4. Write a function reverse_number() that accepts an integer and returns the reversed number.
+
+num = int(input("Enter a number:"))
+
+def reverse_number(num):
+    rev = 0
+
+    while num > 0:
+        digit = num % 10
+        rev = rev * 10 + digit
+        num = num // 10
+
+    return rev
+result = reverse_number(num)
+print("Reverse number is:",result)    

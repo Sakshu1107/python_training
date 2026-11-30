@@ -1,0 +1,38 @@
+Create Database university_db;
+Use university_db;
+Create Table Department(
+dept_id  INT Primary key,
+dept_name Varchar(50) UNIQUE NOT NULL,
+hod Varchar(50)
+);
+
+Create Table Student (
+student_id Int Primary key,
+student_name Varchar(50) NOT NULL,
+gender ENUM('MALE', 'FEMALE'),
+city Varchar(50),
+dept_id INT,
+admission_year int,
+FOREIGN KEY(dept_id)
+References Department(dept_id)
+);
+
+Create  table Courses (
+course_id Int Primary Key,
+course_name Varchar(50),
+credits Int Check(credits BETWEEN 2 and 6)
+);
+
+Create Table Enrollment (
+enroll_id INT Primary Key,
+student_id INT,
+course_id INT,
+marks Int Check(marks BETWEEN 0 and 100),
+foreign key(student_id)
+references Student(student_id),
+foreign key(course_id)
+references Courses(course_id)
+);
+
+
+
