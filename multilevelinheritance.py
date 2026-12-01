@@ -37,5 +37,6 @@ class Son(Mother):
 g1 = Son()
 g1.Father_info()
 g1.Mother_info()
+
 g1.Son_info()       
 
